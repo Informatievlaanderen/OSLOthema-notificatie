@@ -8,17 +8,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ### Changed
-- Apply PascalCase and CamelCase
-- Use values of label-nl for missing values in ap-label-nl
-- Replace http://schema.org with https://schema.org
-- Replace abbreviations
+- VOC: Apply PascalCase and CamelCase
+- VOC: Use values of label-nl for missing values in ap-label-nl
+- VOC: Replace http://schema.org with https://schema.org
+- VOC: Replace abbreviations
+- AP: Apply PascalCase and CamelCase
+- AP: Use values of label-nl for missing values in ap-label-nl
+- AP: Replace http://schema.org with https://schema.org
+- AP: Replace abbreviations
 
 ### Removed
-- Empty `ap-usageNote-nl` values
-- Empty `usageNote-nl` values
-- Empty `ap-definition-nl` values
-- Empty `definition-en` values
-- Empty `definition-nl` values
+- VOC: Empty `ap-usageNote-nl` values
+- VOC: Empty `usageNote-nl` values
+- VOC: Empty `ap-definition-nl` values
+- VOC: Empty `definition-en` values
+- VOC: Empty `definition-nl` values
+- AP: Empty `ap-usageNote-nl` values
+- AP: Empty `usageNote-nl` values
+- AP: Empty `ap-definition-nl` values
+- AP: Empty `definition-nl` values
 
 ## 2025-03-18
   - toolchain 4 alignatie
